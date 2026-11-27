@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>바람결의 제주 이야기</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Gowun+Dodum&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#eef3f2; --ink:#22303a; --muted:#5d6e78; --line:#cfdad9;
+  --sea:#1f3a4d; --glow:#f2a65a; --rose:#e9967a; --mauve:#8a6a86;
+  --serif:"Gowun Batang","Noto Serif KR","Nanum Myeongjo",serif;
+  --sans:"Gowun Dodum","Noto Sans KR","Malgun Gothic",sans-serif;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){--bg:#121a1f;--ink:#e6edf0;--muted:#9fb0b8;--line:#2a3a43;color-scheme:dark}
+}
+:root[data-theme="dark"]{--bg:#121a1f;--ink:#e6edf0;--muted:#9fb0b8;--line:#2a3a43;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.8}
+
+.hero{position:relative;min-height:88vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:4rem 1.5rem 9rem;color:#fff8ef;overflow:hidden;
+  background:linear-gradient(180deg,var(--sea) 0%,var(--mauve) 45%,var(--rose) 72%,var(--glow) 100%)}
+.sun{position:absolute;left:50%;bottom:-6rem;width:15rem;height:15rem;margin-left:-7.5rem;border-radius:50%;
+  background:radial-gradient(circle,#fff3d6 0%,#ffd48f 45%,rgba(255,200,120,0) 72%);animation:rise 4.5s ease-out both}
+@keyframes rise{from{transform:translateY(8rem);opacity:0}to{transform:translateY(0);opacity:1}}
+.hero h1,.hero p,.hero .hi{position:relative;z-index:1}
+.hi{font-size:1.05rem;margin:0 0 .6rem;opacity:.9}
+.hero h1{font-family:var(--serif);font-weight:700;font-size:clamp(2.8rem,10vw,5.2rem);line-height:1.15;margin:0 0 1.2rem;letter-spacing:.02em}
+.hero p.lead{font-family:var(--serif);font-size:clamp(1.05rem,2.6vw,1.3rem);max-width:30rem;margin:0;line-height:1.9}
+.wave{position:absolute;left:0;bottom:-1px;width:100%;height:6rem;display:block}
+.wave path{fill:var(--bg)}
+
+main{max-width:40rem;margin:0 auto;padding:1rem 1.5rem 3rem}
+section{padding:2.5rem 0}
+h2{font-family:var(--serif);font-size:1.7rem;margin:0 0 1rem;line-height:1.4}
+p{margin:0 0 1.1rem;max-width:36rem}
+.muted{color:var(--muted)}
+
+.places{list-style:none;margin:0;padding:0}
+.places li{padding:1.1rem 0 1.1rem 1.1rem;border-left:3px solid var(--glow);margin-bottom:.4rem}
+.places li:nth-child(2){border-color:var(--rose)}
+.places li:nth-child(3){border-color:var(--mauve)}
+.places li:nth-child(4){border-color:var(--sea)}
+.places strong{font-family:var(--serif);font-size:1.15rem;display:block;margin-bottom:.15rem}
+.places span{color:var(--muted)}
+
+blockquote{margin:0;padding:1.6rem 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);font-family:var(--serif);font-size:1.3rem;line-height:1.9}
+
+footer{text-align:center;padding:2rem 1.5rem 3rem;color:var(--muted);font-size:.95rem}
+footer a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--glow);text-underline-offset:.3em}
+a:focus-visible{outline:3px solid var(--glow);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){.sun{animation:none}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="sun" aria-hidden="true"></div>
+  <p class="hi">안녕하세요, 저는</p>
+  <h1>바람결</h1>
+  <p class="lead">제주의 바람과 노을을 따라<br>천천히 걷는 여행자입니다.</p>
+  <svg class="wave" viewBox="0 0 1440 96" preserveAspectRatio="none" aria-hidden="true"><path d="M0 48c180 40 360 40 540 8s360-48 540-16 270 40 360 24v32H0z"/></svg>
+</header>
+
+<main>
+  <section>
+    <h2>저를 소개할게요</h2>
+    <p>처음 제주에 갔던 날, 공항을 나서자마자 불어온 바람이 아직도 기억나요. 그 뒤로 틈만 나면 짐을 싸서 섬으로 향하게 됐어요.</p>
+    <p>유명한 곳을 빠르게 도는 여행보다, 한 동네에 오래 머물며 아침 빛과 저녁 노을을 눈에 담는 여행을 좋아해요. 그렇게 모은 풍경과 작은 이야기들을 이곳에 하나씩 놓아두려고 해요.</p>
+  </section>
+
+  <section>
+    <h2>제주에서 좋아하는 것들</h2>
+    <ul class="places">
+      <li><strong>이른 아침의 바다</strong><span>사람이 없는 해변에서 파도 소리만 듣는 시간이 좋아요.</span></li>
+      <li><strong>해 질 녘 오름</strong><span>천천히 올라 억새 사이로 노을을 기다려요.</span></li>
+      <li><strong>동네 골목 카페</strong><span>따뜻한 차 한 잔과 창밖의 돌담이면 충분해요.</span></li>
+      <li><strong>돌담길 산책</strong><span>목적지 없이 걷다 만나는 풍경이 가장 오래 남아요.</span></li>
+    </ul>
+  </section>
+
+  <section>
+    <blockquote>여행은 멀리 가는 일이 아니라, 천천히 바라보는 일이라고 생각해요.</blockquote>
+  </section>
+
+  <section>
+    <h2>함께 이야기해요</h2>
+    <p>제주 이야기라면 언제든 반가워요. 좋아하는 장소가 있다면 살짝 알려주세요.</p>
+    <p class="muted">여기에 이메일이나 SNS 주소를 넣어 보세요.</p>
+  </section>
+</main>
+
+<footer>
+  바람결의 제주 이야기 · 오늘도 좋은 바람이 불기를
+</footer>
+</body>
+</html>
